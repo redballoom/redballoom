@@ -1,4 +1,4 @@
-### Wenhao Wu (吴文豪)
+### Redballoon
 
 **AI Automation & Deterministic Agent Harness Engineer** · Shenzhen, China  
 *Probabilistic models for intent; deterministic harnesses for execution.*
